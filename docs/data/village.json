@@ -1,11 +1,11 @@
 {
- "as_of": "2026-11-22",
- "sites": 159,
- "stalls": 782,
- "people_per_stall": 161000,
+ "as_of": "2026-11-29",
+ "sites": 160,
+ "stalls": 786,
+ "people_per_stall": 160000,
  "metros": {
   "people": 31,
-  "chargers": 45
+  "chargers": 44
  },
  "regions": [
   {
@@ -30,13 +30,13 @@
    "name": "中部",
    "people": 17,
    "chargers": 20,
-   "ratio": 1.19
+   "ratio": 1.18
   },
   {
    "name": "近畿",
    "people": 18,
    "chargers": 16,
-   "ratio": 0.93
+   "ratio": 0.92
   },
   {
    "name": "中国",
@@ -53,8 +53,8 @@
   {
    "name": "九州・沖縄",
    "people": 11,
-   "chargers": 6,
-   "ratio": 0.54
+   "chargers": 7,
+   "ratio": 0.59
   }
  ],
  "bands": [
@@ -81,10 +81,9 @@
  ],
  "zero_prefs": {
   "names": [
-   "佐賀県",
    "長崎県"
   ],
-  "people": 2
+  "people": 1
  },
  "isolated_cities": {
   "names": [
@@ -111,7 +110,7 @@
  "planned": {
   "within30_now": 85,
   "within30_all": 87,
-  "planned_sites": 15,
+  "planned_sites": 14,
   "still_isolated": [
    "姫路市",
    "福山市",
@@ -195,7 +194,6 @@
    ]
   },
   "zero": [
-   "41",
    "42"
   ],
   "near10": {
@@ -239,7 +237,7 @@
    "38": 42,
    "39": 52,
    "40": 57,
-   "41": 0,
+   "41": 31,
    "42": 0,
    "43": 43,
    "44": 39,
@@ -249,7 +247,7 @@
   },
   "low": {
    "01": 77,
-   "02": 53,
+   "02": 54,
    "03": 43,
    "04": 11,
    "05": 23,
@@ -262,7 +260,7 @@
    "12": 0,
    "13": 0,
    "14": 0,
-   "15": 63,
+   "15": 64,
    "16": 0,
    "17": 8,
    "18": 0,
@@ -285,13 +283,13 @@
    "35": 1,
    "36": 0,
    "37": 9,
-   "38": 39,
+   "38": 40,
    "39": 12,
-   "40": 8,
-   "41": 44,
+   "40": 3,
+   "41": 15,
    "42": 98,
    "43": 100,
-   "44": 23,
+   "44": 19,
    "45": 27,
    "46": 19,
    "47": 100
@@ -337,7 +335,7 @@
    "38": 334000,
    "39": 173000,
    "40": 190000,
-   "41": null,
+   "41": 203000,
    "42": null,
    "43": 435000,
    "44": 281000,
@@ -422,7 +420,7 @@
    "stalls": 16,
    "planned_sites": 5,
    "people_per_stall": 327000,
-   "rank": 37,
+   "rank": 38,
    "mean_km": 42.2,
    "bands": [
     45,
@@ -492,7 +490,7 @@
    "stalls": 3,
    "planned_sites": 0,
    "people_per_stall": 413000,
-   "rank": 42,
+   "rank": 43,
    "mean_km": 37.9,
    "bands": [
     20,
@@ -529,7 +527,7 @@
      "still": true
     }
    ],
-   "low_ratio": 53,
+   "low_ratio": 54,
    "low_examples": [
     "八戸市",
     "弘前市",
@@ -614,7 +612,7 @@
    "stalls": 8,
    "planned_sites": 0,
    "people_per_stall": 288000,
-   "rank": 36,
+   "rank": 37,
    "mean_km": 18.1,
    "bands": [
     54,
@@ -675,7 +673,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 240000,
-   "rank": 29,
+   "rank": 30,
    "mean_km": 34.3,
    "bands": [
     22,
@@ -758,7 +756,7 @@
    "stalls": 8,
    "planned_sites": 0,
    "people_per_stall": 229000,
-   "rank": 24,
+   "rank": 25,
    "mean_km": 27.6,
    "bands": [
     31,
@@ -810,7 +808,7 @@
    "stalls": 14,
    "planned_sites": 0,
    "people_per_stall": 205000,
-   "rank": 22,
+   "rank": 23,
    "mean_km": 16.2,
    "bands": [
     31,
@@ -899,7 +897,7 @@
    "stalls": 33,
    "planned_sites": 0,
    "people_per_stall": 223000,
-   "rank": 23,
+   "rank": 24,
    "mean_km": 8.5,
    "bands": [
     71,
@@ -923,7 +921,7 @@
    "name": "千葉県",
    "pop": 6284480,
    "people_share": 5.0,
-   "charger_share": 5.4,
+   "charger_share": 5.3,
    "sites": 8,
    "stalls": 42,
    "planned_sites": 0,
@@ -952,7 +950,7 @@
    "name": "東京都",
    "pop": 14047594,
    "people_share": 11.1,
-   "charger_share": 18.7,
+   "charger_share": 18.6,
    "sites": 29,
    "stalls": 146,
    "planned_sites": 0,
@@ -1019,7 +1017,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 550000,
-   "rank": 45,
+   "rank": 46,
    "mean_km": 34.4,
    "bands": [
     25,
@@ -1083,7 +1081,7 @@
      "still": true
     }
    ],
-   "low_ratio": 63,
+   "low_ratio": 64,
    "low_examples": [
     "長岡市",
     "上越市",
@@ -1107,7 +1105,7 @@
    "stalls": 4,
    "planned_sites": 1,
    "people_per_stall": 259000,
-   "rank": 31,
+   "rank": 32,
    "mean_km": 14.7,
    "bands": [
     38,
@@ -1136,7 +1134,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 283000,
-   "rank": 35,
+   "rank": 36,
    "mean_km": 18.6,
    "bands": [
     49,
@@ -1399,7 +1397,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 353000,
-   "rank": 41,
+   "rank": 42,
    "mean_km": 18.4,
    "bands": [
     38,
@@ -1438,7 +1436,7 @@
    "stalls": 10,
    "planned_sites": 3,
    "people_per_stall": 258000,
-   "rank": 30,
+   "rank": 31,
    "mean_km": 13.3,
    "bands": [
     69,
@@ -1494,7 +1492,7 @@
    "name": "大阪府",
    "pop": 8837685,
    "people_share": 7.0,
-   "charger_share": 7.7,
+   "charger_share": 7.6,
    "sites": 10,
    "stalls": 60,
    "planned_sites": 0,
@@ -1598,7 +1596,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 331000,
-   "rank": 38,
+   "rank": 39,
    "mean_km": 12.0,
    "bands": [
     39,
@@ -1627,7 +1625,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 231000,
-   "rank": 25,
+   "rank": 26,
    "mean_km": 21.6,
    "bands": [
     11,
@@ -1742,7 +1740,7 @@
    "stalls": 8,
    "planned_sites": 0,
    "people_per_stall": 236000,
-   "rank": 27,
+   "rank": 28,
    "mean_km": 14.3,
    "bands": [
     56,
@@ -1775,7 +1773,7 @@
    "stalls": 12,
    "planned_sites": 0,
    "people_per_stall": 233000,
-   "rank": 26,
+   "rank": 27,
    "mean_km": 21.0,
    "bands": [
     43,
@@ -1845,7 +1843,7 @@
    "stalls": 4,
    "planned_sites": 1,
    "people_per_stall": 336000,
-   "rank": 40,
+   "rank": 41,
    "mean_km": 27.2,
    "bands": [
     12,
@@ -1919,7 +1917,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 238000,
-   "rank": 28,
+   "rank": 29,
    "mean_km": 15.9,
    "bands": [
     46,
@@ -1961,7 +1959,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 334000,
-   "rank": 39,
+   "rank": 40,
    "mean_km": 26.9,
    "bands": [
     42,
@@ -1998,7 +1996,7 @@
      "still": true
     }
    ],
-   "low_ratio": 39,
+   "low_ratio": 40,
    "low_examples": [
     "新居浜市",
     "今治市",
@@ -2050,55 +2048,27 @@
    "name": "福岡県",
    "pop": 5135214,
    "people_share": 4.1,
-   "charger_share": 3.5,
+   "charger_share": 3.4,
    "sites": 6,
    "stalls": 27,
    "planned_sites": 1,
    "people_per_stall": 190000,
    "rank": 17,
-   "mean_km": 13.1,
+   "mean_km": 11.5,
    "bands": [
     57,
-    29,
-    14,
+    38,
+    5,
     0
    ],
-   "isolated": [
-    {
-     "name": "大牟田市",
-     "pop": 111281,
-     "pt": [
-      130.4596,
-      33.0397
-     ],
-     "still": false
-    },
-    {
-     "name": "柳川市",
-     "pop": 64475,
-     "pt": [
-      130.4131,
-      33.157
-     ],
-     "still": false
-    },
-    {
-     "name": "八女市",
-     "pop": 60608,
-     "pt": [
-      130.5971,
-      33.2103
-     ],
-     "still": false
-    }
-   ],
-   "low_ratio": 8,
+   "isolated": [],
+   "low_ratio": 3,
    "low_examples": [
     "大牟田市",
-    "柳川市",
-    "八女市"
+    "上毛町",
+    "吉富町"
    ],
-   "within30_now": 86,
+   "within30_now": 94,
    "within30_all": 97,
    "bbox": [
     130.206,
@@ -2111,37 +2081,27 @@
    "name": "佐賀県",
    "pop": 811442,
    "people_share": 0.6,
-   "charger_share": 0.0,
-   "sites": 0,
-   "stalls": 0,
-   "planned_sites": 1,
-   "people_per_stall": null,
-   "rank": 46,
-   "mean_km": 39.4,
+   "charger_share": 0.5,
+   "sites": 1,
+   "stalls": 4,
+   "planned_sites": 0,
+   "people_per_stall": 203000,
+   "rank": 22,
+   "mean_km": 19.5,
    "bands": [
-    0,
-    21,
-    58,
-    21
+    31,
+    46,
+    23,
+    0
    ],
-   "isolated": [
-    {
-     "name": "伊万里市",
-     "pop": 52629,
-     "pt": [
-      129.8763,
-      33.2848
-     ],
-     "still": false
-    }
-   ],
-   "low_ratio": 44,
+   "isolated": [],
+   "low_ratio": 15,
    "low_examples": [
-    "佐賀市",
     "伊万里市",
-    "武雄市"
+    "鹿島市",
+    "嬉野市"
    ],
-   "within30_now": 21,
+   "within30_now": 77,
    "within30_all": 77,
    "bbox": [
     129.831,
@@ -2160,12 +2120,12 @@
    "planned_sites": 0,
    "people_per_stall": null,
    "rank": 47,
-   "mean_km": 79.8,
+   "mean_km": 65.1,
    "bands": [
     0,
     0,
-    6,
-    94
+    16,
+    84
    ],
    "isolated": [
     {
@@ -2229,8 +2189,8 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 435000,
-   "rank": 43,
-   "mean_km": 21.7,
+   "rank": 44,
+   "mean_km": 21.6,
    "bands": [
     43,
     30,
@@ -2281,7 +2241,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 281000,
-   "rank": 34,
+   "rank": 35,
    "mean_km": 22.3,
    "bands": [
     39,
@@ -2318,11 +2278,11 @@
      "still": true
     }
    ],
-   "low_ratio": 23,
+   "low_ratio": 19,
    "low_examples": [
     "中津市",
-    "日田市",
-    "宇佐市"
+    "宇佐市",
+    "豊後高田市"
    ],
    "within30_now": 68,
    "within30_all": 68,
@@ -2342,7 +2302,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 267000,
-   "rank": 33,
+   "rank": 34,
    "mean_km": 29.9,
    "bands": [
     31,
@@ -2394,7 +2354,7 @@
    "stalls": 6,
    "planned_sites": 0,
    "people_per_stall": 265000,
-   "rank": 32,
+   "rank": 33,
    "mean_km": 42.8,
    "bands": [
     28,
@@ -2437,7 +2397,7 @@
    "stalls": 3,
    "planned_sites": 0,
    "people_per_stall": 489000,
-   "rank": 44,
+   "rank": 45,
    "mean_km": 39.7,
    "bands": [
     51,

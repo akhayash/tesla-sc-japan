@@ -1,7 +1,7 @@
 {
- "as_of": "2026-11-29",
- "sites": 160,
- "stalls": 786,
+ "as_of": "2026-12-06",
+ "sites": 161,
+ "stalls": 790,
  "people_per_stall": 160000,
  "metros": {
   "people": 31,
@@ -11,8 +11,8 @@
   {
    "name": "北海道",
    "people": 4,
-   "chargers": 2,
-   "ratio": 0.49
+   "chargers": 3,
+   "ratio": 0.61
   },
   {
    "name": "東北",
@@ -24,7 +24,7 @@
    "name": "関東",
    "people": 35,
    "chargers": 44,
-   "ratio": 1.27
+   "ratio": 1.26
   },
   {
    "name": "中部",
@@ -42,19 +42,19 @@
    "name": "中国",
    "people": 6,
    "chargers": 4,
-   "ratio": 0.71
+   "ratio": 0.7
   },
   {
    "name": "四国",
    "people": 3,
    "chargers": 3,
-   "ratio": 0.87
+   "ratio": 0.86
   },
   {
    "name": "九州・沖縄",
    "people": 11,
    "chargers": 7,
-   "ratio": 0.59
+   "ratio": 0.58
   }
  ],
  "bands": [
@@ -100,7 +100,7 @@
   "people": 2
  },
  "low_ratio": {
-  "people": 13,
+  "people": 12,
   "examples": [
    "札幌市",
    "熊本市",
@@ -110,7 +110,7 @@
  "planned": {
   "within30_now": 85,
   "within30_all": 87,
-  "planned_sites": 14,
+  "planned_sites": 13,
   "still_isolated": [
    "姫路市",
    "福山市",
@@ -197,7 +197,7 @@
    "42"
   ],
   "near10": {
-   "01": 45,
+   "01": 48,
    "02": 20,
    "03": 28,
    "04": 54,
@@ -246,7 +246,7 @@
    "47": 51
   },
   "low": {
-   "01": 77,
+   "01": 73,
    "02": 54,
    "03": 43,
    "04": 11,
@@ -282,8 +282,8 @@
    "34": 29,
    "35": 1,
    "36": 0,
-   "37": 9,
-   "38": 40,
+   "37": 10,
+   "38": 41,
    "39": 12,
    "40": 3,
    "41": 15,
@@ -295,7 +295,7 @@
    "47": 100
   },
   "per_stall": {
-   "01": 327000,
+   "01": 261000,
    "02": 413000,
    "03": 202000,
    "04": 288000,
@@ -415,18 +415,18 @@
    "name": "北海道",
    "pop": 5224614,
    "people_share": 4.1,
-   "charger_share": 2.0,
-   "sites": 4,
-   "stalls": 16,
-   "planned_sites": 5,
-   "people_per_stall": 327000,
-   "rank": 38,
-   "mean_km": 42.2,
+   "charger_share": 2.5,
+   "sites": 5,
+   "stalls": 20,
+   "planned_sites": 4,
+   "people_per_stall": 261000,
+   "rank": 33,
+   "mean_km": 36.3,
    "bands": [
-    45,
+    48,
     18,
     6,
-    31
+    28
    ],
    "isolated": [
     {
@@ -435,15 +435,6 @@
      "pt": [
       142.3815,
       43.7754
-     ],
-     "still": false
-    },
-    {
-     "name": "釧路市",
-     "pop": 165077,
-     "pt": [
-      144.3685,
-      43.0048
      ],
      "still": false
     },
@@ -466,13 +457,13 @@
      "still": true
     }
    ],
-   "low_ratio": 77,
+   "low_ratio": 73,
    "low_examples": [
     "札幌市",
     "旭川市",
-    "釧路市"
+    "江別市"
    ],
-   "within30_now": 62,
+   "within30_now": 66,
    "within30_all": 79,
    "bbox": [
     140.269,
@@ -612,7 +603,7 @@
    "stalls": 8,
    "planned_sites": 0,
    "people_per_stall": 288000,
-   "rank": 37,
+   "rank": 38,
    "mean_km": 18.1,
    "bands": [
     54,
@@ -950,7 +941,7 @@
    "name": "東京都",
    "pop": 14047594,
    "people_share": 11.1,
-   "charger_share": 18.6,
+   "charger_share": 18.5,
    "sites": 29,
    "stalls": 146,
    "planned_sites": 0,
@@ -983,7 +974,7 @@
    "name": "神奈川県",
    "pop": 9237337,
    "people_share": 7.3,
-   "charger_share": 10.7,
+   "charger_share": 10.6,
    "sites": 18,
    "stalls": 84,
    "planned_sites": 0,
@@ -1134,7 +1125,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 283000,
-   "rank": 36,
+   "rank": 37,
    "mean_km": 18.6,
    "bands": [
     49,
@@ -1334,7 +1325,7 @@
    "name": "愛知県",
    "pop": 7542415,
    "people_share": 6.0,
-   "charger_share": 7.4,
+   "charger_share": 7.3,
    "sites": 10,
    "stalls": 58,
    "planned_sites": 1,
@@ -1521,7 +1512,7 @@
    "name": "兵庫県",
    "pop": 5465002,
    "people_share": 4.3,
-   "charger_share": 3.6,
+   "charger_share": 3.5,
    "sites": 5,
    "stalls": 28,
    "planned_sites": 0,
@@ -1866,7 +1857,7 @@
    "low_examples": [
     "光市",
     "上関町",
-    "田布施町"
+    "下松市"
    ],
    "within30_now": 61,
    "within30_all": 67,
@@ -1936,7 +1927,7 @@
      "still": true
     }
    ],
-   "low_ratio": 9,
+   "low_ratio": 10,
    "low_examples": [
     "観音寺市",
     "三豊市"
@@ -1996,7 +1987,7 @@
      "still": true
     }
    ],
-   "low_ratio": 40,
+   "low_ratio": 41,
    "low_examples": [
     "新居浜市",
     "今治市",
@@ -2066,7 +2057,7 @@
    "low_examples": [
     "大牟田市",
     "上毛町",
-    "吉富町"
+    "豊前市"
    ],
    "within30_now": 94,
    "within30_all": 97,
@@ -2241,7 +2232,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 281000,
-   "rank": 35,
+   "rank": 36,
    "mean_km": 22.3,
    "bands": [
     39,
@@ -2302,7 +2293,7 @@
    "stalls": 4,
    "planned_sites": 0,
    "people_per_stall": 267000,
-   "rank": 34,
+   "rank": 35,
    "mean_km": 29.9,
    "bands": [
     31,
@@ -2354,7 +2345,7 @@
    "stalls": 6,
    "planned_sites": 0,
    "people_per_stall": 265000,
-   "rank": 33,
+   "rank": 34,
    "mean_km": 42.8,
    "bands": [
     28,
